@@ -1,0 +1,550 @@
+{
+  "tickets": [
+    {
+      "id": "TKT-QU77JL",
+      "name": "Aman Singh",
+      "empCode": " EMO- 123",
+      "email": "amankumar9334722552@gmail.com",
+      "department": "cssxs",
+      "issue": "hvjgvdsygvdvgjhyvjd",
+      "outcome": "fuvgkyufdvgkyufdvgfdvf",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "pending",
+      "createdAt": "2026-05-06T07:08:33.767Z",
+      "updatedAt": "2026-05-06T07:08:33.767Z",
+      "founderEmail": ""
+    },
+    {
+      "id": "TKT-UB8CA7",
+      "name": "Aman Singh",
+      "empCode": "scsxs",
+      "email": "amankumar9334722552@gmail.com",
+      "department": "",
+      "issue": "dsdsds",
+      "outcome": "scscscs",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "pending",
+      "createdAt": "2026-05-06T07:13:18.488Z",
+      "updatedAt": "2026-05-06T07:13:18.488Z",
+      "founderEmail": ""
+    },
+    {
+      "id": "TKT-M7LOP0",
+      "name": "Aman Singh",
+      "empCode": "gdcgdscysd",
+      "email": "amankumar9334722552@gmail.com",
+      "department": "",
+      "issue": "jgdjyfjdssfd",
+      "outcome": "kygfkyufgbduygyuds",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "pending",
+      "createdAt": "2026-05-06T07:14:56.930Z",
+      "updatedAt": "2026-05-06T07:14:56.930Z",
+      "founderEmail": ""
+    },
+    {
+      "id": "TKT-OGI53J",
+      "name": "Aman",
+      "empCode": "gfdhf",
+      "email": "amankumar9334722552@gmail.com",
+      "department": "",
+      "issue": "ufdghgdg",
+      "outcome": "dyvhdsvds",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "resolved",
+      "createdAt": "2026-05-06T07:24:23.651Z",
+      "updatedAt": "2026-05-06T07:25:08.772Z",
+      "founderEmail": ""
+    },
+    {
+      "id": "TKT-8I50F0",
+      "name": "Aman",
+      "empCode": "dsdcdsc",
+      "email": "amankumar9334722552@gmail.com",
+      "department": "",
+      "issue": "sfdfsdfv",
+      "outcome": "dvsvsfv",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "resolved",
+      "createdAt": "2026-05-06T07:30:36.471Z",
+      "updatedAt": "2026-05-06T07:30:58.608Z",
+      "founderEmail": "amanpersonal94710@gmail.com"
+    },
+    {
+      "id": "TKT-9E87UY",
+      "name": "Aman ",
+      "empCode": "hgfyst",
+      "email": "amankumar9334722552@gmail.com",
+      "department": "gdcjgdfc",
+      "issue": "fgjdycfsdf",
+      "outcome": "hgjfdshfcjds",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "unsolved",
+      "createdAt": "2026-05-06T07:39:10.913Z",
+      "updatedAt": "2026-05-06T07:39:41.612Z",
+      "founderEmail": "amanpersonal94710@gmail.com"
+    },
+    {
+      "id": "TKT-D2F4D2",
+      "name": "dghsgdyd",
+      "empCode": "hfgvddhg",
+      "email": "amankumar9334722552@gmail.com",
+      "department": "sgdvvcs",
+      "issue": "kdyufyugds",
+      "outcome": "hjkgdfgdu",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "pending",
+      "createdAt": "2026-05-06T07:40:37.414Z",
+      "updatedAt": "2026-05-06T07:40:37.414Z",
+      "founderEmail": "amanpersonal94710@gmail.com"
+    },
+    {
+      "id": "TKT-9OLRSR",
+      "name": "xcdc",
+      "empCode": "dccd",
+      "email": "amankumar9334722552@gmail.com",
+      "department": "dwdwd",
+      "issue": "edwdeded",
+      "outcome": "effefed",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "pending",
+      "createdAt": "2026-05-06T07:48:25.179Z",
+      "updatedAt": "2026-05-06T07:48:25.179Z",
+      "founderEmail": "amanpersonal94710@gmail.com"
+    },
+    {
+      "id": "TKT-8L8M8Y",
+      "name": "vgdvchds",
+      "empCode": "ffjdsdd",
+      "email": "amankumar9334722552@gmail.com",
+      "department": "ccxc",
+      "issue": "cdcdcdcd",
+      "outcome": "cdccee",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "pending",
+      "createdAt": "2026-05-06T07:54:46.846Z",
+      "updatedAt": "2026-05-06T07:54:46.846Z",
+      "founderEmail": "amanpersonal94710@gmail.com"
+    },
+    {
+      "id": "TKT-BUCS5K",
+      "name": "cxcccc",
+      "empCode": "cccdc",
+      "email": "amankumar9334722552@gmail.com",
+      "department": "cdscc",
+      "issue": "ddcdcd",
+      "outcome": "cdcdcdc",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "pending",
+      "createdAt": "2026-05-06T09:37:47.209Z",
+      "updatedAt": "2026-05-06T09:37:47.209Z",
+      "founderEmail": "amanpersonal94710@gmail.com"
+    },
+    {
+      "id": "TKT-91POE2",
+      "name": "dfdscd",
+      "empCode": "cscsc",
+      "email": "ddcsdc@gmail.com",
+      "department": "cdsc",
+      "issue": "cdcdcdscdc",
+      "outcome": "scdscdc",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "pending",
+      "createdAt": "2026-05-06T10:09:29.519Z",
+      "updatedAt": "2026-05-06T10:09:29.519Z",
+      "founderEmail": "amanpersonal94710@gmail.com"
+    },
+    {
+      "id": "TKT-2UF2UU",
+      "name": "zzz",
+      "empCode": "zz",
+      "email": "xzxxs@gmail.com",
+      "department": "dxs",
+      "issue": "sxsxs",
+      "outcome": "ssx",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "pending",
+      "createdAt": "2026-05-06T10:14:04.229Z",
+      "updatedAt": "2026-05-06T10:14:04.229Z",
+      "founderEmail": "amanpersonal94710@gmail.com"
+    },
+    {
+      "id": "TKT-L6S7CA",
+      "name": "sdscsc",
+      "empCode": "scscscscsc",
+      "email": "sdccc@gmail.com",
+      "department": "ssx",
+      "issue": "sxssxs",
+      "outcome": "cscscx",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "pending",
+      "createdAt": "2026-05-06T10:51:28.961Z",
+      "updatedAt": "2026-05-06T10:51:28.961Z",
+      "founderEmail": "amanpersonal94710@gmail.com"
+    },
+    {
+      "id": "TKT-WU4ZMS",
+      "name": "dcdcdcd",
+      "empCode": "cdcdcd",
+      "email": "dcdcd@gmail.com",
+      "department": "xsxsx",
+      "issue": "cdcdcdc",
+      "outcome": "cdcdcdcdc",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "pending",
+      "createdAt": "2026-05-06T10:56:28.333Z",
+      "updatedAt": "2026-05-06T10:56:28.333Z",
+      "founderEmail": "amanpersonal94710@gmail.com"
+    },
+    {
+      "id": "TKT-HM5HIU",
+      "name": "John Test",
+      "empCode": "EMP-TEST-001",
+      "email": "test@company.com",
+      "department": "",
+      "issue": "Test issue for escalation email testing. This is a test ticket to verify that the escalation email is sent to the founder after 24 hours (1 minute for testing).",
+      "outcome": "Verify that escalation email is received by the founder",
+      "priority": "normal",
+      "boardMember": {
+        "id": 1,
+        "name": "Amit Verma",
+        "role": "Operations",
+        "email": "amit.verma@company.com",
+        "initials": "AV"
+      },
+      "status": "escalated",
+      "createdAt": "2026-05-06T11:01:31.738Z",
+      "updatedAt": "2026-05-06T11:02:36.923Z",
+      "founderEmail": "amansingh@royalchains.com"
+    },
+    {
+      "id": "TKT-YWUE4Z",
+      "name": "Test User 2",
+      "empCode": "EMP-TEST-002",
+      "email": "testuser2@company.com",
+      "department": "",
+      "issue": "Testing escalation email to amanpersonal94710@gmail.com. This test ticket should escalate to the newly configured founder email after 1 minute.",
+      "outcome": "Confirm email received at founder address",
+      "priority": "normal",
+      "boardMember": {
+        "id": 2,
+        "name": "Priya Nair",
+        "role": "HR & Culture",
+        "email": "priya.nair@company.com",
+        "initials": "PN"
+      },
+      "status": "escalated",
+      "createdAt": "2026-05-06T11:07:58.161Z",
+      "updatedAt": "2026-05-06T11:09:01.375Z",
+      "founderEmail": "amanpersonal94710@gmail.com"
+    },
+    {
+      "id": "TKT-5LIPR0",
+      "name": "fddvd",
+      "empCode": "dcscsc",
+      "email": "csdvdsc@gmail.com",
+      "department": "xaxa",
+      "issue": "sxscsscs",
+      "outcome": "cscscscsxsxsxs",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "escalated",
+      "createdAt": "2026-05-06T11:11:01.101Z",
+      "updatedAt": "2026-05-06T11:12:04.087Z",
+      "founderEmail": "amankumar9334722552@gmail.com"
+    },
+    {
+      "id": "TKT-7BEAUB",
+      "name": "dfdcd",
+      "empCode": "dcdcdcd",
+      "email": "dcdcdc@gmail.com",
+      "department": "",
+      "issue": "xxxsxsx",
+      "outcome": "xsxsx",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "resolved",
+      "createdAt": "2026-05-06T11:13:59.954Z",
+      "updatedAt": "2026-05-06T11:14:14.401Z",
+      "founderEmail": "amankumar9334722552@gmail.com"
+    },
+    {
+      "id": "TKT-D2IGK5",
+      "name": "xxcxx",
+      "empCode": "x x x x x x ",
+      "email": "dcdcdc@gmail.com",
+      "department": "",
+      "issue": "dcdcdcd",
+      "outcome": "cdcdcdc",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "escalated",
+      "createdAt": "2026-05-06T11:27:01.072Z",
+      "updatedAt": "2026-05-06T11:28:05.437Z",
+      "founderEmail": "amankumar9334722552@gmail.com"
+    },
+    {
+      "id": "TKT-BSL3D6",
+      "name": "scsc",
+      "empCode": "cdcdc",
+      "email": "dvdcdc@gmail.com",
+      "department": "",
+      "issue": "dcdcdc",
+      "outcome": "dcfdec",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "resolved",
+      "createdAt": "2026-05-06T11:28:53.616Z",
+      "updatedAt": "2026-05-06T11:29:15.194Z",
+      "founderEmail": "amankumar9334722552@gmail.com"
+    },
+    {
+      "id": "TKT-51USJD",
+      "name": "Aman",
+      "empCode": "fsts",
+      "email": "vsvchsvc@gmail.com",
+      "department": "",
+      "issue": "fstg",
+      "outcome": "gdsycc",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "resolved",
+      "createdAt": "2026-05-06T12:34:17.507Z",
+      "updatedAt": "2026-05-06T12:35:04.313Z",
+      "founderEmail": "amankumar9334722552@gmail.com"
+    },
+    {
+      "id": "TKT-FOU53Q",
+      "name": "dcdcdc",
+      "empCode": "ccscs",
+      "email": "cdccs@gmail.com",
+      "department": "dscsds",
+      "issue": "dsdcsdc",
+      "outcome": "csdcdsdcdc",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "escalated",
+      "createdAt": "2026-05-07T05:08:10.571Z",
+      "updatedAt": "2026-05-07T05:09:15.184Z",
+      "founderEmail": "amankumar9334722552@gmail.com"
+    },
+    {
+      "id": "TKT-GC6V8G",
+      "name": "asaa",
+      "empCode": "xaxsxsx",
+      "email": "sxsxsax@gmail.com",
+      "department": "",
+      "issue": "scscsc",
+      "outcome": "cdcdcd",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "escalated",
+      "createdAt": "2026-05-07T05:09:55.644Z",
+      "updatedAt": "2026-05-07T05:10:59.567Z",
+      "founderEmail": "amankumar9334722552@gmail.com"
+    },
+    {
+      "id": "TKT-86GWTF",
+      "name": "dss",
+      "empCode": "ssxsx",
+      "email": "scsxs@gmail.com",
+      "department": "",
+      "issue": "xcxcx",
+      "outcome": "cdxcdc",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "resolved",
+      "createdAt": "2026-05-07T05:12:27.891Z",
+      "updatedAt": "2026-05-07T05:12:52.173Z",
+      "founderEmail": "amankumar9334722552@gmail.com"
+    },
+    {
+      "id": "TKT-28BHSV",
+      "name": "ddscdc",
+      "empCode": "cdcdcc",
+      "email": "dcdcdc@gmail.com",
+      "department": "",
+      "issue": "cdcd",
+      "outcome": "dccd",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "escalated",
+      "createdAt": "2026-05-07T05:28:15.217Z",
+      "updatedAt": "2026-05-07T05:29:19.763Z",
+      "founderEmail": "amankumar9334722552@gmail.com"
+    },
+    {
+      "id": "TKT-UO0S37",
+      "name": "hfvdjgvcd",
+      "empCode": "hdcgdc",
+      "email": "amankumar9334722552@gmail.com",
+      "department": "",
+      "issue": "gf",
+      "outcome": "vhvh",
+      "priority": "normal",
+      "boardMember": {
+        "id": 6,
+        "name": "Aman Singh",
+        "role": "Software Developer",
+        "email": "amankumar6201067208@gmail.com",
+        "initials": "AS"
+      },
+      "status": "resolved",
+      "createdAt": "2026-05-07T05:28:55.645Z",
+      "updatedAt": "2026-05-07T05:29:16.180Z",
+      "founderEmail": "amankumar9334722552@gmail.com"
+    }
+  ]
+}
